@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE CAR SHOP | Where Machines Are Reborn</title>
+    <meta name="description"
+        content="Mirror finishes. Second-look presence. The kind of car that makes people stop and stare. This is what we deliver.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- HEADER / NAV                                 -->
+    <!-- ═══════════════════════════════════════════ -->
+    <header class="main-header" id="main-header">
+        <div class="logo">THE CAR SHOP</div>
+        <nav class="sub-nav">
+            <a href="#transformation">The Result</a>
+            <a href="#pillars">What You Get</a>
+            <a href="#cta-final">Book Now</a>
+        </nav>
+        <button class="cta-outline"
+            onclick="document.getElementById('cta-final').scrollIntoView({behavior:'smooth'})">Inquire</button>
+    </header>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- SECTION 0: HERO — THE SURGICAL REVEAL        -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="hero-section" id="hero">
+        <div class="sticky-container">
+            <div class="canvas-container">
+                <canvas id="hero-canvas"></canvas>
+            </div>
+
+            <div class="hero-content">
+                <p class="hero-eyebrow">AUTOMOTIVE EXCELLENCE</p>
+                <h1 class="hero-title">YOUR CAR.<br>REBORN.</h1>
+                <p class="hero-subtitle">Not a service. A transformation. The kind of finish that makes strangers stop
+                    and stare.</p>
+                <button class="cta-primary"
+                    onclick="document.getElementById('transformation').scrollIntoView({behavior:'smooth'})">See the
+                    Result</button>
+            </div>
+
+            <div class="scroll-indicator">
+                <span class="scroll-text">SCROLL TO DECONSTRUCT</span>
+                <div class="scroll-line"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- SECTION 1: THE TRANSFORMATION                -->
+    <!-- Sell the GRASS — what they WALK AWAY with    -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="transformation-section" id="transformation">
+
+        <!-- Full-bleed image with text overlay -->
+        <div class="transformation-hero">
+            <div class="transformation-image-wrap">
+                <img src="./mirror-finish.png" alt="Mirror-perfect automotive finish reflecting light"
+                    class="transformation-bg" id="transform-img">
+            </div>
+            <div class="transformation-overlay">
+                <p class="section-eyebrow">THE OUTCOME</p>
+                <h2 class="transformation-title">This Is What<br>You Drive Away In.</h2>
+                <p class="transformation-desc">
+                    A finish so deep your reflection has a reflection. Paint that bends light like water.
+                    Every line restored to the day it left the factory — or better.
+                    This isn't what we do. <strong>This is what you get.</strong>
+                </p>
+            </div>
+        </div>
+
+        <!-- The 3 Pillars — Sell outcomes, not services -->
+        <div class="pillars-grid" id="pillars">
+
+            <div class="pillar" id="pillar-1">
+                <div class="pillar-number">01</div>
+                <div class="pillar-icon">
+                    <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="24" cy="24" r="20" />
+                        <path d="M24 4C24 4 16 18 16 26a8 8 0 1 0 16 0c0-8-8-22-8-22z" />
+                    </svg>
+                </div>
+                <h3 class="pillar-title">Mirror-Glass Finish</h3>
+                <p class="pillar-desc">The kind of shine that makes people ask "is that new?" on a ten-year-old car. A
+                    surface so flawless it reflects the sky like still water.</p>
+            </div>
+
+            <div class="pillar" id="pillar-2">
+                <div class="pillar-number">02</div>
+                <div class="pillar-icon">
+                    <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <rect x="6" y="6" width="36" height="36" rx="4" />
+                        <path d="M6 18h36M18 6v36" />
+                    </svg>
+                </div>
+                <h3 class="pillar-title">A Clean Slate</h3>
+                <p class="pillar-desc">Rust, paint damage, years of wear — gone. Not covered up. Not sanded over. Erased
+                    like it never happened. Your car's history, rewritten.</p>
+            </div>
+
+            <div class="pillar" id="pillar-3">
+                <div class="pillar-number">03</div>
+                <div class="pillar-icon">
+                    <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M24 4l6 12 13 2-9.5 9 2 13-11.5-6-11.5 6 2-13L6 18l13-2z" />
+                    </svg>
+                </div>
+                <h3 class="pillar-title">Second-Look Presence</h3>
+                <p class="pillar-desc">That feeling when you walk back to your car in the parking lot and catch yourself
+                    smiling. Upgraded stance, refined details, unmistakable presence.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- SECTION 2: FINAL CTA — THE CLOSE             -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="cta-section" id="cta-final">
+        <div class="cta-bg-image">
+            <img src="./luxury-result.png" alt="Luxury car at golden hour" class="cta-bg-img">
+        </div>
+        <div class="cta-content">
+            <p class="section-eyebrow">READY?</p>
+            <h2 class="cta-headline">Your Car Deserves<br>To Turn Heads.</h2>
+            <p class="cta-subtext">Walk in with a car. Drive out with a statement. Let's get started.</p>
+            <div class="cta-buttons">
+                <button class="cta-primary cta-large" id="book-now-btn">Book Your Appointment</button>
+                <button class="cta-outline cta-large" id="call-btn">Call Us Now</button>
+            </div>
+            <div class="cta-trust">
+                <div class="trust-item">
+                    <span class="trust-number" data-target="500">0</span>
+                    <span class="trust-label">Cars Transformed</span>
+                </div>
+                <div class="trust-divider"></div>
+                <div class="trust-item">
+                    <span class="trust-number" data-target="100">0</span>
+                    <span class="trust-label">5-Star Reviews</span>
+                </div>
+                <div class="trust-divider"></div>
+                <div class="trust-item">
+                    <span class="trust-number" data-target="8">0</span>
+                    <span class="trust-label">Years of Precision</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">THE CAR SHOP</div>
+            <p class="footer-tagline">Where machines are reborn.</p>
+            <div class="footer-links">
+                <a href="#hero">Home</a>
+                <a href="#transformation">Results</a>
+                <a href="#cta-final">Book</a>
+            </div>
+            <p class="footer-copy">&copy; 2026 The Car Shop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
